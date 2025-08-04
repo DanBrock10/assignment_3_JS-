@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dog Image Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1> Random Dog Image Viewer</h1>
+    <p>Pick a breed to see a random image!</p>
+
+    <select id="breedSelect">
+      <option value="">-- Choose a breed --</option>
+    </select>
+
+    <div id="dogContainer">
+      <img id="dogImage" src="" alt="Random Dog Image" />
+    </div>
+
+    <button id="refreshButton">Get New Dog</button>
+
+    <footer>
+      <p>API from <a href="https://dog.ceo/dog-api/" target="_blank">Dog CEO API</a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
